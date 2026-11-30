@@ -18,7 +18,7 @@ ENV/
 !figures/Figure_2_flowsheet-&-boundaries.png
 *.eps
 *.csv
-
+!sea/data/ei.csv
 # Python packaging and build artifacts
 build/
 dist/

@@ -1,0 +1,16 @@
+﻿Element,Material Assessed,Estimated EI Score (from Fig A),ei_score,Status in 2023,Source Location in PDF
+Al,Aluminium/Bauxite,~6.0,6,Critical (CRM),Figure A (Page 9)
+C,Coking Coal / Natural Graphite,~4.5 (Coking Coal) / ~3.0 (Graphite),4.5,Critical (CRM),Figure A (Page 9)
+Ca,Calcium,Not Assessed,0,N/A,Not in candidate list (Page 6)
+Co,Cobalt,~7.0,7,Critical (CRM),Figure A (Page 9)
+Cu,Copper,~3.0,3,Strategic (SRM - does not meet CRM threshold),Figure A (Page 9) & Footnote on Page 7
+F,Fluorspar,~5.0,5,Critical (CRM),Figure A (Page 9)
+Fe,Iron,Not Assessed,0,N/A,Not in candidate list (Page 6)
+H,Hydrogen,~3.0,3,Non-Critical,Figure A (Page 9)
+Li,Lithium,~4.0,4,Critical (CRM),Figure A (Page 9)
+Mn,Manganese,~6.5,6.5,Critical (CRM),Figure A (Page 9)
+Na,Sodium,Not Assessed,0,N/A,Not in candidate list (Page 6)
+Ni,Nickel,~5.0,5,Strategic (SRM - does not meet CRM threshold),Figure A (Page 9) & Footnote on Page 7
+O,Oxygen,Not Assessed,0,N/A,Not in candidate list (Page 6)
+P,Phosphorus,~6.5,6.5,Critical (CRM),Figure A (Page 9)
+S,Sulphur,~1.8,1.8,Non-Critical,Figure A (Page 9)
