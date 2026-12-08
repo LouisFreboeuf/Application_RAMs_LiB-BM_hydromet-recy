@@ -13,27 +13,36 @@ The article assesses resource dissipation in the hydrometallurgical recycling of
 
 ## Repository structure
 
-The repository is organised by assessment method. Each Jupyter notebook is self-contained and reads its input data from the folder it belongs to; the code used to generate a manuscript figure is always placed in a section whose title is preceded by the 📰 emoji (e.g. `📰 Figure 4: ...`).
+The repository is organised by assessment method, with one section folder per resource assessment method (`sea/`, `eca/`, `lca/`), each documented by its own `README.md`. Each method section is covered by a single consolidated Jupyter notebook whose section titles state which part of the manuscript or of the supplementary material (SM) they address (the ECA requires no notebook, see `eca/README.md`); the notebook reads its input data from the folder it belongs to, and the code used to generate a manuscript figure is always placed in a section whose title is preceded by the 📰 emoji (e.g. `📰 Figure 4: ...`).
 
 ```text
 .
 ├── figures/                          Figure 2: process flowsheet & system boundaries (PNG)
 ├── sea/                              Statistical Entropy Analysis (SEA)
-│   ├── main_sea.ipynb                Main SEA: stage construction, entropy & RSE results
-│   │                                 (📰 Figures 3a, 3b and S1)
-│   ├── sea.ipynb                     Robustness of the SEA (SM-3) (📰 Figures S2 and S3)
+│   ├── sea.ipynb                     Consolidated SEA notebook: input-data harvesting,
+│   │                                 stage-diagram construction (📰 Figure S1), SEA calculation,
+│   │                                 analysis (📰 Figures 3a, 3b) and robustness assessment
+│   │                                 (📰 Figures S2, S3, S3.4)
 │   ├── sea.xlsx                      Input data: elemental mass balance of the 12 unit processes
 │   ├── 32B21520                      Duplicate copy of the sea.xlsx workbook
-│   └── results/                      mass_balance_results.xlsx: computed mass balances per stage
+│   ├── data/                         ei.csv: economic importance scores (EU CRM) for the
+│   │                                 economically weighted SEA
+│   ├── results/                      mass_balance_results.xlsx: computed mass balances per stage
+│   └── README.md                     Section README: notebook sections ↔ manuscript / SM sections
 ├── eca/                              Exergy Cost Analysis (Exergy Cost Theory)
 │   ├── traditional_ECA.xlsx          Thermoeconomic ECA model of the flowsheet (traditional approach)
 │   ├── residue_ECA.xlsx              ECA model with residue/waste cost allocation
-│   └── ModelResults.xlsx             Exergy cost results (flows, streams, processes, unit costs)
+│   ├── ModelResults.xlsx             Exergy cost results (flows, streams, processes, unit costs)
+│   └── README.md                     Section README: data files ↔ manuscript / SM sections
+│                                     (no notebook is required for the ECA)
 ├── lca/                              Life Cycle Assessment (Brightway / ecoinvent 3.12)
-│   ├── LCAs.ipynb                    LCI creation (3 transcription types), LCIA methods
-│   │                                 (CExD, CExD+, GWP), LCIA results & contribution trees
+│   ├── lca.ipynb                     Consolidated LCA notebook: LCI creation (3 transcription
+│   │                                 types), LCIA methods (CExD, CExD+, CExD-, GWP), LCIA
+│   │                                 results & contribution trees, and sensitivity to the
+│   │                                 exergy dataset (HSC vs. ChemApp, SM-3, Section 5)
 │   ├── biosphere_own.xlsx            Custom biosphere flows for the exergy-based indicators
-│   ├── readme.md                     Notes on restoring the Brightway project backup
+│   ├── README.md                     Section README: notebook sections ↔ manuscript / SM
+│   │                                 sections, and Brightway project backup restoration
 │   └── settings.json                 Editor settings (Markdown link validation off)
 ├── contrib_data/
 │   └── contrib_data.xlsx             Contribution analysis input data exported from the
@@ -57,8 +66,8 @@ uv run jupyter lab
 
 Notes:
 
-- `sea/main_sea.ipynb`, `sea/sea.ipynb` and `contrib_results.ipynb` only need the Excel files of this repository and run as-is.
-- `lca/LCAs.ipynb` additionally requires a licensed copy of **ecoinvent 3.12** and the Brightway project backup of the case study (see `lca/readme.md`). The backup archive and the ecoinvent database are **not** redistributed here because of licence restrictions; the notebook documents how to restore them (`bw2io.backup.restore_project_directory`).
+- `sea/sea.ipynb` and `contrib_results.ipynb` only need the Excel/CSV files of this repository and run as-is.
+- `lca/lca.ipynb` additionally requires a licensed copy of **ecoinvent 3.12** and the Brightway project backup of the case study (see `lca/README.md`). The backup archive and the ecoinvent database are **not** redistributed here because of licence restrictions; the notebook documents how to restore them (`bw2io.backup.restore_project_directory`).
 - Figures are exported by `figures_style.py` (`save_figure`) as SVG/EPS (+ CSV of the underlying data) into a local `results` folder.
 
 ## License and citation
