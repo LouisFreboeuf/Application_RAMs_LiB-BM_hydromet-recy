@@ -1,6 +1,6 @@
 {
-  "title": "Quantifying resource dissipation applied to Li-ion battery recycling: Integrating Statistical Entropy Analysis and Exergy Cost Theory Insights into LCA",
-  "description": "<p>Data and code accompanying the research article \u201cQuantifying resource dissipation applied to Li-ion battery recycling: Integrating Statistical Entropy Analysis and Exergy Cost Theory Insights into LCA\u201d. The repository contains: (i) the Statistical Entropy Analysis (SEA) of a simulated hydrometallurgical Li-ion battery recycling flowsheet (12 unit processes, U1\u2013U12), including robustness checks; (ii) the Exergy Cost Analysis (ECA) thermoeconomic models (traditional and residue approaches) and their results; (iii) the Brightway LCA implementation of the case study with exergy-based resource indicators (Cumulative Exergy Demand, CExD, and Cumulative Exergy Dissipation, CExD+) under three system-boundary transcriptions, based on ecoinvent 3.12 (not redistributed, licence restrictions); and (iv) the contribution analysis data exported from the Activity Browser (beta) \u201cTiers\u201d panel used for the path contribution analyses of Figures 4, 5, 6 and Supplementary Material 4. In the notebooks, the code used to generate a manuscript figure is placed in a section preceded by the \ud83d\udcf0 emoji.</p>",
+  "title": "Assessing Resource Dissipation in Lithium-Ion Battery Recycling: Integrating Statistical Entropy Analysis and Exergy Cost Analysis into Life Cycle Assessment",
+  "description": "<p>Data and code accompanying the research article “Assessing Resource Dissipation in Lithium-Ion Battery Recycling: Integrating Statistical Entropy Analysis and Exergy Cost Analysis into Life Cycle Assessment” (Freboeuf, Perocillo, Sonnemann, Léonard, Pirard, Beylot; submitted to Cleaner Waste Systems). The repository is organised by resource assessment method, and each section README maps the notebook sections to the sections of the manuscript and of the supplementary material (SM). It contains: (i) the Statistical Entropy Analysis (SEA) of a simulated hydrometallurgical Li-ion battery recycling flowsheet (12 unit processes, U1–U12), including the stage-diagram construction with recycling loops, the robustness checks over four admissible original processes, and the economically weighted SEA (<code>sea/sea.ipynb</code>); (ii) the Exergy Cost Analysis (ECA) thermoeconomic models (traditional and residue approaches) and their results (<code>eca/</code>); (iii) the Brightway 2.5 LCA implementation of the case study under three transcriptions (system-, process- and product-type), with conventional CExD, GWP and the two proposed exergy-based indicators CExD+ (cut-off flows characterised) and foreground CExD− (Cumulative Exergy Dissipation), and the sensitivity of the results to the exergy dataset (HSC versus ChemApp thermochemical exergies, SM-3, Section 5) (<code>lca/lca.ipynb</code>), based on ecoinvent 3.12 (not redistributed, licence restrictions); (iv) the life cycle inventory and exergy data (<code>SM2_LCI-data.xlsx</code>, Supplementary Material 2) and the HSC flowsheet data (<code>HSC_data.xlsx</code>); (v) the ChemApp calculations of the stream Gibbs free energies and thermochemical exergies (<code>Chemapp/</code>); and (vi) the contribution analysis data exported from the Activity Browser (beta) “Tiers” panel used for the path contribution analyses of the manuscript figures and of Supplementary Material 4. In the notebooks, the code used to generate a manuscript figure is placed in a section preceded by the 📰 emoji.</p><p>Changes in v2.0.0: repository restructured to match the manuscript sections of the second submission (notebooks renamed <code>lca/lca.ipynb</code> and <code>sea/sea.ipynb</code>, data files renamed <code>SM2_LCI-data.xlsx</code> and <code>HSC_data.xlsx</code>, superseded versions removed); SEA relative statistical entropy normalised over the 14 elements present in the flowsheet (Fe, absent from all flows, excluded); addition of the exergy-dataset sensitivity (ChemApp); article title updated.</p>",
   "creators": [
     {
       "name": "Freboeuf, Louis",
@@ -8,19 +8,19 @@
     },
     {
       "name": "Perocillo, Yvonne Kaye",
-      "affiliation": "Products, Environment, and Processes (PEPs), Chemical Engineering, University of Li\u00e8ge"
+      "affiliation": "Products, Environment, and Processes (PEPs), Chemical Engineering, University of Liège"
     },
     {
       "name": "Sonnemann, Guido",
       "affiliation": "Univ. Bordeaux, CNRS, Bordeaux INP, ISM, UMR 5255"
     },
     {
-      "name": "L\u00e9onard, Ang\u00e9lique",
-      "affiliation": "Products, Environment, and Processes (PEPs), Chemical Engineering, University of Li\u00e8ge"
+      "name": "Léonard, Angélique",
+      "affiliation": "Products, Environment, and Processes (PEPs), Chemical Engineering, University of Liège"
     },
     {
       "name": "Pirard, Eric",
-      "affiliation": "Georesources, Mineral Engineering and Extractive Metallurgy (GeMMe), University of Li\u00e8ge"
+      "affiliation": "Georesources, Mineral Engineering and Extractive Metallurgy (GeMMe), University of Liège"
     },
     {
       "name": "Beylot, Antoine",
@@ -31,14 +31,17 @@
     "Resource dissipation",
     "Li-ion battery recycling",
     "Statistical Entropy Analysis",
-    "Exergy Cost Theory",
+    "Exergy Cost Analysis",
     "Life Cycle Assessment",
     "Hydrometallurgy",
-    "Critical raw materials"
+    "Critical raw materials",
+    "Exergy",
+    "Cumulative Exergy Demand"
   ],
   "access_right": "open",
   "license": "cc-by-4.0",
   "upload_type": "dataset",
   "language": "eng",
-  "notes": "The ecoinvent 3.12 database and the Brightway project backup are not included due to licence restrictions. Related article: \u201cQuantifying resource dissipation applied to Li-ion battery recycling: Integrating Statistical Entropy Analysis and Exergy Cost Theory Insights into LCA\u201d (Freboeuf, Perocillo, Sonnemann, L\u00e9onard, Pirard, Beylot)."
+  "notes": "The ecoinvent 3.12 database and the Brightway project backup are not included due to licence restrictions. Related article: “Assessing Resource Dissipation in Lithium-Ion Battery Recycling: Integrating Statistical Entropy Analysis and Exergy Cost Analysis into Life Cycle Assessment” (Freboeuf, Perocillo, Sonnemann, Léonard, Pirard, Beylot). Previous article title (v1.0.0): “Quantifying resource dissipation applied to Li-ion battery recycling: Integrating Statistical Entropy Analysis and Exergy Cost Theory Insights into LCA”.",
+  "version": "v2.0.0"
 }

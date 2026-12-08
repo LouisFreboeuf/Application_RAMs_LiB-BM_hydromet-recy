@@ -1,8 +1,8 @@
-# Quantifying resource dissipation applied to Li-ion battery recycling
+# Assessing Resource Dissipation in Lithium-Ion Battery Recycling
 
 Data and code repository for the research article:
 
-> **Quantifying resource dissipation applied to Li-ion battery recycling: Integrating Statistical Entropy Analysis and Exergy Cost Theory Insights into LCA**
+> **Assessing Resource Dissipation in Lithium-Ion Battery Recycling: Integrating Statistical Entropy Analysis and Exergy Cost Analysis into Life Cycle Assessment**
 > Louis Freboeuf (Univ. Bordeaux, CNRS, Bordeaux INP, ISM, UMR 5255), Yvonne Kaye Perocillo (PEPs, University of Liège), Guido Sonnemann (Univ. Bordeaux, CNRS, Bordeaux INP, ISM, UMR 5255), Angélique Léonard (PEPs, University of Liège), Eric Pirard (GeMMe, University of Liège), Antoine Beylot (BRGM – French Geological Survey).
 
 The article assesses resource dissipation in the hydrometallurgical recycling of Li-ion battery black mass by combining three complementary perspectives: **Statistical Entropy Analysis (SEA)**, **Exergy Cost Theory / Exergy Cost Analysis (ECA)**, and **Life Cycle Assessment (LCA)** with exergy-based resource indicators (Cumulative Exergy Demand, CExD, and Cumulative Exergy Dissipation). The case study is a simulated hydrometallurgical recycling flowsheet of 12 unit processes (U1–U12), from black-mass pulping to lithium carbonate precipitation, transcribed into the Brightway LCA framework under three system-boundary definitions (system-, process- and product-type transcriptions).
@@ -18,6 +18,16 @@ The repository is organised by assessment method, with one section folder per re
 ```text
 .
 ├── figures/                          Figure 2: process flowsheet & system boundaries (PNG)
+├── SM2_LCI-data.xlsx                 Supplementary Material 2: life cycle inventory of the 12 unit
+│                                     processes, with HSC and ChemApp exergy data (last two columns)
+├── HSC_data.xlsx                     HSC flowsheet data (stream compositions and process temperatures)
+├── Chemapp/                          ChemApp calculations of the stream Gibbs free energies and
+│   │                                 thermochemical exergies (SM-3, Section 5)
+│   ├── LiBs_deltaG_v2.ipynb          Delta G and thermochemical exergy of all flows (ChemApp values of SM-2)
+│   ├── LiBs_deltaG.ipynb             Earlier Delta G-only version (database comparison)
+│   ├── New_db_*_GTOx+FS.ipynb/.cst   ChemApp data files (all-phases and solid-phase databases)
+│   │                                 and their equi2py-generated set-up notebooks
+│   └── ref_exergy_hsc.xlsx           Reference-element chemical exergies (HSC, Szargut)
 ├── sea/                              Statistical Entropy Analysis (SEA)
 │   ├── sea.ipynb                     Consolidated SEA notebook: input-data harvesting,
 │   │                                 stage-diagram construction (📰 Figure S1), SEA calculation,
