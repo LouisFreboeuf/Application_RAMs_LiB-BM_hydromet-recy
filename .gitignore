@@ -40,3 +40,6 @@ htmlcov/
 # OS/editor-generated files
 .DS_Store
 Thumbs.db
+
+# Licensed ChemApp/FactSage (GTT) data files: not redistributed
+*.cst
