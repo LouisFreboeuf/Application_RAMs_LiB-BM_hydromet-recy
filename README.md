@@ -25,8 +25,9 @@ The repository is organised by assessment method, with one section folder per re
 │   │                                 thermochemical exergies (SM-3, Section 5)
 │   ├── LiBs_deltaG_v2.ipynb          Delta G and thermochemical exergy of all flows (ChemApp values of SM-2)
 │   ├── LiBs_deltaG.ipynb             Earlier Delta G-only version (database comparison)
-│   ├── New_db_*_GTOx+FS.ipynb/.cst   ChemApp data files (all-phases and solid-phase databases)
-│   │                                 and their equi2py-generated set-up notebooks
+│   ├── New_db_*_GTOx+FS.ipynb        equi2py-generated set-up notebooks of the ChemApp data files
+│   │                                 (all-phases and solid-phase .cst files, not redistributed:
+│   │                                 licensed GTT/FactSage data)
 │   └── ref_exergy_hsc.xlsx           Reference-element chemical exergies (HSC, Szargut)
 ├── sea/                              Statistical Entropy Analysis (SEA)
 │   ├── sea.ipynb                     Consolidated SEA notebook: input-data harvesting,
