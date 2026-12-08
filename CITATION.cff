@@ -3,9 +3,9 @@ message: >-
   If you use this repository, please cite the associated research article
   and this repository.
 title: >-
-  Quantifying resource dissipation applied to Li-ion battery recycling:
-  Integrating Statistical Entropy Analysis and Exergy Cost Theory Insights
-  into LCA
+  Assessing Resource Dissipation in Lithium-Ion Battery Recycling:
+  Integrating Statistical Entropy Analysis and Exergy Cost Analysis into
+  Life Cycle Assessment
 type: dataset
 authors:
   - family-names: Freboeuf
@@ -31,20 +31,25 @@ keywords:
   - Resource dissipation
   - Li-ion battery recycling
   - Statistical Entropy Analysis
-  - Exergy Cost Theory
+  - Exergy Cost Analysis
   - Life Cycle Assessment
   - Hydrometallurgy
   - Critical raw materials
+  - Exergy
+  - Cumulative Exergy Demand
 license: CC-BY-4.0
-version: "1.0.0"
-date-released: "2026-11-10"
-repository-code: "https://github.com/LouisFreboeuf/Resource_Assessment_Hydromet-Recycling-Case-Stuy"
+version: "2.0.0"
+date-released: "2026-12-08"
+repository-code: "https://github.com/LouisFreboeuf/Application_RAMs_LiB-BM_hydromet-recy"
 abstract: >-
-  Data and code accompanying the research article "Quantifying resource
-  dissipation applied to Li-ion battery recycling: Integrating Statistical
-  Entropy Analysis and Exergy Cost Theory Insights into LCA". The repository
-  contains the Statistical Entropy Analysis (SEA) of a simulated
-  hydrometallurgical Li-ion battery recycling flowsheet, the Exergy Cost
-  Analysis (ECA) thermoeconomic models, the Brightway LCA implementation
-  with exergy-based resource indicators (CExD, CExD+), and the contribution
-  analysis data exported from the Activity Browser (beta) "Tiers" panel.
+  Data and code accompanying the research article "Assessing Resource
+  Dissipation in Lithium-Ion Battery Recycling: Integrating Statistical
+  Entropy Analysis and Exergy Cost Analysis into Life Cycle Assessment".
+  The repository contains the Statistical Entropy Analysis (SEA) of a
+  simulated hydrometallurgical Li-ion battery recycling flowsheet, the
+  Exergy Cost Analysis (ECA) thermoeconomic models, the Brightway LCA
+  implementation with exergy-based resource indicators (CExD, CExD+,
+  foreground CExD-) and the sensitivity to the exergy dataset (HSC versus
+  ChemApp), the life cycle inventory and exergy data (SM-2), the ChemApp
+  thermochemical exergy calculations, and the contribution analysis data
+  exported from the Activity Browser (beta) "Tiers" panel.
