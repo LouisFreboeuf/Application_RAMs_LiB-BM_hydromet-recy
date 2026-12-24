@@ -1,0 +1,13 @@
+process,max_rank,all_ranks,option,original_process
+u1_black-mass-pulping,1,[1],1,u1_black-mass-pulping
+u2_leaching,2,[2],1,u1_black-mass-pulping
+u4_purification,3,[3],1,u1_black-mass-pulping
+u5_filtrate-impurities,4,[4],1,u1_black-mass-pulping
+u12_tank,5,[5],1,u1_black-mass-pulping
+u7_precipitation_trans-Me,5,[5],1,u1_black-mass-pulping
+u8_filtration_trans-Me,6,[6],1,u1_black-mass-pulping
+u10_precipitation-Li,7,[7],1,u1_black-mass-pulping
+u11_filtration-Li,8,[8],1,u1_black-mass-pulping
+u3_hydrated-lime_pulping,2,[2],1,u1_black-mass-pulping
+u6_NaOH_pulping,4,[4],1,u1_black-mass-pulping
+u9_NaCO3-pulping,6,[6],1,u1_black-mass-pulping
