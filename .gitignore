@@ -23,6 +23,10 @@ ENV/
 !sea/results/*.csv
 !sea/results/*.svg
 !sea/results/*.png
+# Figures 4 and 5 of the manuscript (contrib_results.ipynb)
+!results/*.csv
+!results/*.svg
+!results/*.png
 # Python packaging and build artifacts
 build/
 dist/

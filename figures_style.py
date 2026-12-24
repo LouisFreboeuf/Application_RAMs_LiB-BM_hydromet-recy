@@ -52,6 +52,7 @@ STYLE = {
     "savefig.dpi": 600,
     "savefig.bbox": "tight",
     "svg.fonttype": "none",
+    "mathtext.default": "regular",
 }
 
 
