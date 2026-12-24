@@ -1,0 +1,7 @@
+flow_name,flow_type,producer_process,producer_rank,consumer
+f_1-0_off-gases,elementary,u1_black-mass-pulping,1,natural environment
+f_2-0_off-gases,elementary,u2_leaching,2,natural environment
+f_5-0_impurities,product,u5_filtrate-impurities,4,background
+f_8-0_trans-me-hydroxide,product,u8_filtration_trans-Me,6,"economic environment, fu"
+f_11-0_Li2CO3,product,u11_filtration-Li,8,"economic environment, fu"
+f_12-0_output-wastes,product,u12_tank,5,background

@@ -1,0 +1,3 @@
+flow_name,flow_type,producer_process,producer_rank,consumer_process,consumer_rank
+f_11-12_filtrate,product,u11_filtration-Li,8,u12_tank,5
+f_12-1_int-recycled,product,u12_tank,5,u1_black-mass-pulping,1

@@ -1,0 +1,13 @@
+process,max_rank,all_ranks,option,original_process
+u3_hydrated-lime_pulping,1,[1],2,u3_hydrated-lime_pulping
+u4_purification,2,[2],2,u3_hydrated-lime_pulping
+u5_filtrate-impurities,3,[3],2,u3_hydrated-lime_pulping
+u12_tank,4,[4],2,u3_hydrated-lime_pulping
+u7_precipitation_trans-Me,4,[4],2,u3_hydrated-lime_pulping
+u1_black-mass-pulping,5,[5],2,u3_hydrated-lime_pulping
+u8_filtration_trans-Me,5,[5],2,u3_hydrated-lime_pulping
+u2_leaching,6,[6],2,u3_hydrated-lime_pulping
+u10_precipitation-Li,6,[6],2,u3_hydrated-lime_pulping
+u11_filtration-Li,7,[7],2,u3_hydrated-lime_pulping
+u6_NaOH_pulping,3,[3],2,u3_hydrated-lime_pulping
+u9_NaCO3-pulping,5,[5],2,u3_hydrated-lime_pulping

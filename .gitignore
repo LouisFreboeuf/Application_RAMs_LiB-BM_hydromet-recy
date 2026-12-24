@@ -19,6 +19,10 @@ ENV/
 *.eps
 *.csv
 !sea/data/ei.csv
+# SEA results reported in the manuscript and SM-3
+!sea/results/*.csv
+!sea/results/*.svg
+!sea/results/*.png
 # Python packaging and build artifacts
 build/
 dist/

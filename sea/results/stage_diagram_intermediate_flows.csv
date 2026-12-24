@@ -1,0 +1,12 @@
+flow_name,flow_type,provider_process,provider_rank,consumer_process,consumer_rank
+f_1-2_black-mass,product,u1_black-mass-pulping,1,u2_leaching,2
+f_2-4_pls,product,u2_leaching,2,u4_purification,3
+f_3-4_hydrated-lime,product,u3_hydrated-lime_pulping,2,u4_purification,3
+f_4-5_pls-purified,product,u4_purification,3,u5_filtrate-impurities,4
+f_5-7_filtrate,product,u5_filtrate-impurities,4,u7_precipitation_trans-Me,5
+f_6-7_NaOH-pulp,product,u6_NaOH_pulping,4,u7_precipitation_trans-Me,5
+f_7-8_pls-wo-impurities,product,u7_precipitation_trans-Me,5,u8_filtration_trans-Me,6
+f_8-10_filtrate,product,u8_filtration_trans-Me,6,u10_precipitation-Li,7
+f_9-10_Na2CO3-pulp,product,u9_NaCO3-pulping,6,u10_precipitation-Li,7
+f_10-11_filtrate_Li,product,u10_precipitation-Li,7,u11_filtration-Li,8
+f_5-12_wash-water,product,u5_filtrate-impurities,4,u12_tank,5
