@@ -10,7 +10,7 @@ Statistical Entropy Analysis of the hydrometallurgical Li-ion battery black-mass
 | `sea.xlsx` | Input data: elemental mass balance of the 12 unit processes (flowsheet simulation) |
 | `32B21520` | Duplicate copy of the `sea.xlsx` workbook |
 | `data/ei.csv` | Economic importance (EI) scores of the chemical elements, EU critical raw materials assessment, used by the economically weighted SEA |
-| `results/` | Computed outputs (e.g. `mass_balance_results.xlsx`, mass balances per stage) |
+| `results/` | Outputs of `sea.ipynb`: figures (SVG; PNG for SM-3), underlying data (CSV) and mass balances per stage (`mass_balance_results.xlsx`). `Figure_S3_2_original-processes`, `Figure_S3_3` and `figure_S3_4_*` are the SM-3 figures S2, S3 and S3.4 |
 
 ## Notebook section map (`sea.ipynb`)
 

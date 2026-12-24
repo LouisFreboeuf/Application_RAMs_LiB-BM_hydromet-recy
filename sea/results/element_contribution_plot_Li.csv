@@ -1,0 +1,10 @@
+flow_name,rechberger_normalized,relative_normalized
+f_0-10_HF-heating,0.0,0.0
+f_0-9_H2O,0.0,0.0
+f_0-9_Na2CO3,0.0,0.0
+f_1-0_off-gases,0.0,0.0
+f_12-0_output-wastes,0.1079778010197142,0.10797780101971419
+f_12-1_int-recycled,0.1079778010197142,0.1079778010197142
+f_2-0_off-gases,0.0,0.0
+f_5-0_impurities,0.1089018445305576,0.10890184453055758
+f_7-8_pls-wo-impurities,0.10947904292101396,0.10947904292101399

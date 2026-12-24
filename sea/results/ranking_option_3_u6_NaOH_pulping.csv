@@ -1,0 +1,13 @@
+process,max_rank,all_ranks,option,original_process
+u6_NaOH_pulping,1,[1],3,u6_NaOH_pulping
+u7_precipitation_trans-Me,2,[2],3,u6_NaOH_pulping
+u8_filtration_trans-Me,3,[3],3,u6_NaOH_pulping
+u10_precipitation-Li,4,[4],3,u6_NaOH_pulping
+u11_filtration-Li,5,[5],3,u6_NaOH_pulping
+u12_tank,6,[6],3,u6_NaOH_pulping
+u1_black-mass-pulping,7,[7],3,u6_NaOH_pulping
+u2_leaching,8,[8],3,u6_NaOH_pulping
+u4_purification,9,[9],3,u6_NaOH_pulping
+u5_filtrate-impurities,10,[10],3,u6_NaOH_pulping
+u3_hydrated-lime_pulping,8,[8],3,u6_NaOH_pulping
+u9_NaCO3-pulping,3,[3],3,u6_NaOH_pulping
