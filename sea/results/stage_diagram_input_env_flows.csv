@@ -1,0 +1,16 @@
+flow_name,flow_type,consumer_process,consumer_rank,provider
+f_0-1_eol-libs,product,u1_black-mass-pulping,1,"economic environment, fu"
+f_0-1_HF-heating,product,u1_black-mass-pulping,1,background
+f_0-2_H2SO4,product,u2_leaching,2,background
+f_0-2_HF-cooling,product,u2_leaching,2,background
+f_0-3_H2O,product,u3_hydrated-lime_pulping,2,background
+f_0-3_Ca(OH)2,product,u3_hydrated-lime_pulping,2,natural environment
+f_0-4_HF-heating,product,u4_purification,3,background
+f_0-5_wash-water,product,u5_filtrate-impurities,4,natural environment
+f_0-6_Na(OH),product,u6_NaOH_pulping,4,background
+f_0-6_H2O,product,u6_NaOH_pulping,4,natural environment
+f_0-6_HF-heating,product,u6_NaOH_pulping,4,background
+f_0-7_HF_cooling,product,u7_precipitation_trans-Me,5,background
+f_0-9_Na2CO3,product,u9_NaCO3-pulping,6,background
+f_0-9_H2O,product,u9_NaCO3-pulping,6,natural environment
+f_0-10_HF-heating,product,u10_precipitation-Li,7,background

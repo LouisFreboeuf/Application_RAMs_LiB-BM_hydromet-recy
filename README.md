@@ -38,7 +38,7 @@ The repository is organised by assessment method, with one section folder per re
 │   ├── 32B21520                      Duplicate copy of the sea.xlsx workbook
 │   ├── data/                         ei.csv: economic importance scores (EU CRM) for the
 │   │                                 economically weighted SEA
-│   ├── results/                      mass_balance_results.xlsx: computed mass balances per stage
+│   ├── results/                      Final SEA outputs: figures (SVG, PNG), underlying data (CSV)
 │   └── README.md                     Section README: notebook sections ↔ manuscript / SM sections
 ├── eca/                              Exergy Cost Analysis (Exergy Cost Theory)
 │   ├── traditional_ECA.xlsx          Thermoeconomic ECA model of the flowsheet (traditional approach)
