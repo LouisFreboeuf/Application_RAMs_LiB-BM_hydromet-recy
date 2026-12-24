@@ -1,0 +1,19 @@
+method,process,cumulative_MJ-eq,direct_MJ-eq
+nr,u1_BM-pulping,1.315698693210598,0.0
+nr,u2_leaching,33.69488693160024,0.0
+nr,u3_Ca(OH)2_pulp,4.21848606186092,0.0
+nr,u4_purification,1.832238864677888,0.0
+nr,u5_filtrate-impurities,0.9519298443896831,0.0
+nr,u6_NaOH_pulping,32.21645188346103,0.0
+nr,u9_NaCO3-pulping,2.171123845273966,0.0
+nr,TOTAL (perform_fu),76.40535411258267,0.0
+nr_cutoff,u11_filtration-Li,-0.2005280057571426,-0.2005280057571426
+nr_cutoff,u1_BM-pulping,13.592775414402,12.27707672119141
+nr_cutoff,u2_leaching,33.69488693160024,0.0
+nr_cutoff,u3_Ca(OH)2_pulp,4.21848606186092,0.0
+nr_cutoff,u4_purification,1.832238864677888,0.0
+nr_cutoff,u5_filtrate-impurities,0.9519298443896831,0.0
+nr_cutoff,u6_NaOH_pulping,32.21645188346103,0.0
+nr_cutoff,u8_filtration_trans-Me,-0.4324958693701717,-0.4324958693701717
+nr_cutoff,u9_NaCO3-pulping,2.171123845273966,0.0
+nr_cutoff,TOTAL (perform_fu),88.04940695864676,0.0
