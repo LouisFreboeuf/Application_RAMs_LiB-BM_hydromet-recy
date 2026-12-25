@@ -23,12 +23,14 @@ The repository is organised by assessment method, with one section folder per re
 ├── HSC_data.xlsx                     HSC flowsheet data (stream compositions and process temperatures)
 ├── Chemapp/                          ChemApp calculations of the stream Gibbs free energies and
 │   │                                 thermochemical exergies (SM-3, Section 5)
-│   ├── LiBs_deltaG_v2.ipynb          Delta G and thermochemical exergy of all flows (ChemApp values of SM-2)
-│   ├── LiBs_deltaG.ipynb             Earlier Delta G-only version (database comparison)
-│   ├── New_db_*_GTOx+FS.ipynb        equi2py-generated set-up notebooks of the ChemApp data files
-│   │                                 (all-phases and solid-phase .cst files, not redistributed:
-│   │                                 licensed GTT/FactSage data)
-│   └── ref_exergy_hsc.xlsx           Reference-element chemical exergies (HSC, Szargut)
+│   ├── chemapp.ipynb                 Consolidated ChemApp notebook: Delta G and thermochemical
+│   │                                 exergy of all flows (ChemApp values of SM-2), and set-up
+│   │                                 check of the ChemApp data files (valid ChemApp licence
+│   │                                 needed, .cst files not shared: see Chemapp/README.md)
+│   ├── LiBs_deltaG_v2_exergy_flows.csv  Results with the SM-2 input, per stream and database
+│   ├── LiBs_deltaG_flows.csv         Results with the HSC input (Delta G only)
+│   ├── ref_exergy_hsc.xlsx           Reference-element chemical exergies (HSC, Szargut)
+│   └── README.md                     Section README: files ↔ SM sections, how to run
 ├── sea/                              Statistical Entropy Analysis (SEA)
 │   ├── sea.ipynb                     Consolidated SEA notebook: input-data harvesting,
 │   │                                 stage-diagram construction (📰 Figure S1), SEA calculation,
@@ -61,6 +63,8 @@ The repository is organised by assessment method, with one section folder per re
 │                                     path contribution analyses of Figures 4, 5, 6 and SM-4
 ├── contrib_results.ipynb            Path contribution analysis from contrib_data.xlsx
 │                                     (📰 Figure 4 and Figure 5)
+├── results/                          Outputs of contrib_results.ipynb: Figures 4 and 5 (SVG, PNG)
+│                                     and underlying data (CSV)
 ├── figures_style.py                  Shared matplotlib style and figure export helpers
 ├── pyproject.toml / uv.lock          Python environment definition (uv)
 └── LICENSE                           CC BY 4.0
@@ -79,6 +83,7 @@ Notes:
 
 - `sea/sea.ipynb` and `contrib_results.ipynb` only need the Excel/CSV files of this repository and run as-is.
 - `lca/lca.ipynb` additionally requires a licensed copy of **ecoinvent 3.12** and the Brightway project backup of the case study (see `lca/README.md`). The backup archive and the ecoinvent database are **not** redistributed here because of licence restrictions; the notebook documents how to restore them (`bw2io.backup.restore_project_directory`).
+- `Chemapp/chemapp.ipynb` requires a valid ChemApp licence. The `.cst` data files are not shared; `Chemapp/README.md` explains how to obtain them with FactSage.
 - Figures are exported by `figures_style.py` (`save_figure`) as SVG/EPS (+ CSV of the underlying data) into a local `results` folder.
 
 ## License and citation

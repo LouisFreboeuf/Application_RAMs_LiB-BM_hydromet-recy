@@ -38,8 +38,8 @@ keywords:
   - Exergy
   - Cumulative Exergy Demand
 license: CC-BY-4.0
-version: "2.0.0"
-date-released: "2026-12-08"
+version: "3.0.0"
+date-released: "2026-12-25"
 repository-code: "https://github.com/LouisFreboeuf/Application_RAMs_LiB-BM_hydromet-recy"
 abstract: >-
   Data and code accompanying the research article "Assessing Resource
