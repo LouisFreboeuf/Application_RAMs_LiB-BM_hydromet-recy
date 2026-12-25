@@ -23,13 +23,12 @@ The repository is organised by assessment method, with one section folder per re
 ├── HSC_data.xlsx                     HSC flowsheet data (stream compositions and process temperatures)
 ├── Chemapp/                          ChemApp calculations of the stream Gibbs free energies and
 │   │                                 thermochemical exergies (SM-3, Section 5)
-│   ├── LiBs_deltaG_v2.ipynb          Delta G and thermochemical exergy of all flows (ChemApp values of SM-2)
-│   ├── LiBs_deltaG.ipynb             Earlier Delta G-only version (database comparison)
-│   ├── New_db_*_GTOx+FS.ipynb        equi2py-generated set-up notebooks of the ChemApp data files
-│   │                                 (all-phases and solid-phase .cst files, not redistributed:
-│   │                                 licensed GTT/FactSage data)
-│   ├── LiBs_deltaG_v2_exergy_flows.csv  Results of LiBs_deltaG_v2.ipynb per stream and database
-│   ├── LiBs_deltaG_flows.csv         Results of LiBs_deltaG.ipynb per stream and database
+│   ├── chemapp.ipynb                 Consolidated ChemApp notebook: Delta G and thermochemical
+│   │                                 exergy of all flows (ChemApp values of SM-2), and set-up
+│   │                                 check of the ChemApp data files (.cst files, not
+│   │                                 redistributed: licensed GTT/FactSage data)
+│   ├── LiBs_deltaG_v2_exergy_flows.csv  Results with the SM-2 input, per stream and database
+│   ├── LiBs_deltaG_flows.csv         Results with the HSC input (Delta G only)
 │   ├── ref_exergy_hsc.xlsx           Reference-element chemical exergies (HSC, Szargut)
 │   └── README.md                     Section README: files ↔ SM sections, how to run
 ├── sea/                              Statistical Entropy Analysis (SEA)
