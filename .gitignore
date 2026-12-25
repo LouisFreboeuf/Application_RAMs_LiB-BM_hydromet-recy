@@ -53,5 +53,5 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
-# Licensed ChemApp/FactSage (GTT) data files: not redistributed
+# ChemApp data files extracted from FactSage: not shared (see Chemapp/README.md)
 *.cst

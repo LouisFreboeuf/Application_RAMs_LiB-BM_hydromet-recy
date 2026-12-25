@@ -42,6 +42,6 @@
   "license": "cc-by-4.0",
   "upload_type": "dataset",
   "language": "eng",
-  "notes": "The ecoinvent 3.12 database and the Brightway project backup are not included due to licence restrictions. Related article: “Assessing Resource Dissipation in Lithium-Ion Battery Recycling: Integrating Statistical Entropy Analysis and Exergy Cost Analysis into Life Cycle Assessment” (Freboeuf, Perocillo, Sonnemann, Léonard, Pirard, Beylot). Previous article title (v1.0.0): “Quantifying resource dissipation applied to Li-ion battery recycling: Integrating Statistical Entropy Analysis and Exergy Cost Theory Insights into LCA”.",
+  "notes": "The ecoinvent 3.12 database and the Brightway project backup are not included due to licence restrictions. A valid ChemApp licence is needed for the ChemApp calculations; the ChemApp data files (.cst) are not included, and Chemapp/README.md explains how to obtain them with FactSage. Related article: “Assessing Resource Dissipation in Lithium-Ion Battery Recycling: Integrating Statistical Entropy Analysis and Exergy Cost Analysis into Life Cycle Assessment” (Freboeuf, Perocillo, Sonnemann, Léonard, Pirard, Beylot). Previous article title (v1.0.0): “Quantifying resource dissipation applied to Li-ion battery recycling: Integrating Statistical Entropy Analysis and Exergy Cost Theory Insights into LCA”.",
   "version": "v3.0.0"
 }

@@ -25,8 +25,8 @@ The repository is organised by assessment method, with one section folder per re
 │   │                                 thermochemical exergies (SM-3, Section 5)
 │   ├── chemapp.ipynb                 Consolidated ChemApp notebook: Delta G and thermochemical
 │   │                                 exergy of all flows (ChemApp values of SM-2), and set-up
-│   │                                 check of the ChemApp data files (.cst files, not
-│   │                                 redistributed: licensed GTT/FactSage data)
+│   │                                 check of the ChemApp data files (valid ChemApp licence
+│   │                                 needed, .cst files not shared: see Chemapp/README.md)
 │   ├── LiBs_deltaG_v2_exergy_flows.csv  Results with the SM-2 input, per stream and database
 │   ├── LiBs_deltaG_flows.csv         Results with the HSC input (Delta G only)
 │   ├── ref_exergy_hsc.xlsx           Reference-element chemical exergies (HSC, Szargut)
@@ -83,6 +83,7 @@ Notes:
 
 - `sea/sea.ipynb` and `contrib_results.ipynb` only need the Excel/CSV files of this repository and run as-is.
 - `lca/lca.ipynb` additionally requires a licensed copy of **ecoinvent 3.12** and the Brightway project backup of the case study (see `lca/README.md`). The backup archive and the ecoinvent database are **not** redistributed here because of licence restrictions; the notebook documents how to restore them (`bw2io.backup.restore_project_directory`).
+- `Chemapp/chemapp.ipynb` requires a valid ChemApp licence. The `.cst` data files are not shared; `Chemapp/README.md` explains how to obtain them with FactSage.
 - Figures are exported by `figures_style.py` (`save_figure`) as SVG/EPS (+ CSV of the underlying data) into a local `results` folder.
 
 ## License and citation
