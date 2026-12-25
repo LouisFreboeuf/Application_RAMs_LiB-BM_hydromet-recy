@@ -27,6 +27,10 @@ ENV/
 !results/*.csv
 !results/*.svg
 !results/*.png
+# ChemApp results (stream Delta G and thermochemical exergies, SM-3 Section 5)
+!Chemapp/LiBs_deltaG_flows.csv
+!Chemapp/LiBs_deltaG_v2_exergy_flows.csv
+
 # Python packaging and build artifacts
 build/
 dist/

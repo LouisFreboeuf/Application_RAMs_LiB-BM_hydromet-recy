@@ -28,7 +28,10 @@ The repository is organised by assessment method, with one section folder per re
 │   ├── New_db_*_GTOx+FS.ipynb        equi2py-generated set-up notebooks of the ChemApp data files
 │   │                                 (all-phases and solid-phase .cst files, not redistributed:
 │   │                                 licensed GTT/FactSage data)
-│   └── ref_exergy_hsc.xlsx           Reference-element chemical exergies (HSC, Szargut)
+│   ├── LiBs_deltaG_v2_exergy_flows.csv  Results of LiBs_deltaG_v2.ipynb per stream and database
+│   ├── LiBs_deltaG_flows.csv         Results of LiBs_deltaG.ipynb per stream and database
+│   ├── ref_exergy_hsc.xlsx           Reference-element chemical exergies (HSC, Szargut)
+│   └── README.md                     Section README: files ↔ SM sections, how to run
 ├── sea/                              Statistical Entropy Analysis (SEA)
 │   ├── sea.ipynb                     Consolidated SEA notebook: input-data harvesting,
 │   │                                 stage-diagram construction (📰 Figure S1), SEA calculation,
@@ -61,6 +64,8 @@ The repository is organised by assessment method, with one section folder per re
 │                                     path contribution analyses of Figures 4, 5, 6 and SM-4
 ├── contrib_results.ipynb            Path contribution analysis from contrib_data.xlsx
 │                                     (📰 Figure 4 and Figure 5)
+├── results/                          Outputs of contrib_results.ipynb: Figures 4 and 5 (SVG, PNG)
+│                                     and underlying data (CSV)
 ├── figures_style.py                  Shared matplotlib style and figure export helpers
 ├── pyproject.toml / uv.lock          Python environment definition (uv)
 └── LICENSE                           CC BY 4.0
